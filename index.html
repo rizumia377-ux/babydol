@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIVE NOW</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+      background: black;
+    }
+
+    .video-container {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      height: 100vh;
+      aspect-ratio: 9/16;
+      z-index: 0;
+    }
+
+    .video-container video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      height: 100vh;
+      aspect-ratio: 9/16;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.3);
+      text-align: center;
+      color: #fff;
+      z-index: 1;
+      padding: 20px;
+    }
+
+    .overlay h1 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+      max-width: 90%;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      background-color: #ff5722;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e64a19;
+    }
+
+    @media (max-width: 768px) {
+      .overlay h1 {
+        font-size: 1.5em;
+      }
+
+      .btn {
+        font-size: 1em;
+        padding: 12px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="video-container">
+  <video autoplay muted loop playsinline>
+    <source src="https://fuckleady.com/WhatsApp%20Video%202025-04-15%20at%2013.16.22_4e0bb4b6.mp4" type="video/mp4">
+    আপনার ব্রাউজার ভিডিও সাপোর্ট করেনা।
+  </video>
+</div>
+
+
+<div class="overlay">
+  <h1>
+    Now Join For Fuck Me <span style="color: red;">"LIVE NOW"</span> <span style="color: #00ffff;">Click Here</span>
+  </h1>
+  <button class="btn" id="clickBtn">LIVE NOW</button>
+</div>
+
+
+
+<script>
+  let clickCount = 0;
+  const firstLink = "https://data527.click/e01acb7649574e9e03d0/251c8dd14a/?placementName=paid";
+  
+  const secondLink = "https://data527.click/e01acb7649574e9e03d0/251c8dd14a/?placementName=paid";
+
+  document.getElementById("clickBtn").addEventListener("click", function () {
+    clickCount++;
+    if (clickCount === 1) {
+      window.location.href = firstLink;
+    } else {
+      window.location.href = secondLink;
+    }
+  });
+</script>
+
+</body>
+</html>
